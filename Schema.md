@@ -18,7 +18,7 @@
 | price | decimal| not null|
 
 
-#watchlist
+# watchlist
 | column name| data type | details |
 | -----------|-----------|---------|
 | id         | integer| not null, primary key|
