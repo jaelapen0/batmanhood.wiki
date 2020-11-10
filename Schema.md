@@ -32,4 +32,7 @@
 | id         | integer| not null, primary key|
 | user_id | integer | not null, foreign_key|
 | stock_id | integer | not null, foreign_key|
-| is_complete | boolean| not null, default: false|
+| transaction_type | string | not null|
+| shares quantity | integer | not null|
+|transaction cost| decimal| |not null|
+| is_completed | boolean| not null, default: false|
