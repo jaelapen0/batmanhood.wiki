@@ -7,7 +7,7 @@ Batmanhood is the best platform based in Gotham to purchase and sell stocks, etf
 * demo login
 ## 3. Stocks - 3 days (11/19 - 11/21)
 * Use api to pull stock information
-*
+* create graphs that show stocks price history by current day, week, month,year and coloring based on if its up or down
 * detailed stock info
 
 ## 4. Search Stocks - 1 day
