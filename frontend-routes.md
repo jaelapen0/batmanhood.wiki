@@ -11,18 +11,18 @@ The components are organized as follows:
 The following routes, defined in App, will render components between NavBar and Footer.
 
 * /(when not logged in)
-** Splash
+  - Splash
 * / (when logged in)
-** portfolio
-** Watchlist
-** search
+  - portfolio
+  - Watchlist
+  - search
 * /login
-** SessionForm
+  - SessionForm
 * /signup
-** Signup Form
+  - Signup Form
 * /users/:userId
-** ProfileComponent
-** Stocks_index
-** StockIndexItem
+  - ProfileComponent
+  - Stocks_index
+  - StockIndexItem
 * /stocks/:stockId
-* show_stock
+  - show_stock
