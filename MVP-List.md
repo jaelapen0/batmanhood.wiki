@@ -1,19 +1,26 @@
 Batmanhood is the best platform based in Gotham to purchase and sell stocks, etfs mutual funds.
-## 1. Heroku Hosting - 1 day
+## 1. Heroku Hosting - .5 day (11/16)
 
-## 2. User accounts - 2 days
+## 2. User accounts - 2.5 days (11/19)
 * User cans signup/ login and out with user authentication
 * Certain features restricted without login (buying and watching stocks)
-## 3. Stocks - 2 days
+* demo login
+## 3. Stocks - 3 days (11/19 - 11/21)
 * Use api to pull stock information
-* News feed related to market or specific stocks
+*
 * detailed stock info
-* make stock transactions
+
 ## 4. Search Stocks - 1 day
-*able to look up stocks
+*able to look up stocks by stock name /ticker symbol
 * header has stock searchbar
 ## 5. Watchlist 2 days
-*users able to pin watchlist with current prices
+*users able to pin watchlist with current prices (creating watchlist item)
+*users able to remove stocks from their watchlists (destroying watch list item)
 ## 6. DashBoard and portfolio - 2days
 * Users have portfolios that show previous transactions
+* make stock transactions
 ## 7. Production Readme
+
+
+# bonus
+* News feed related to market or specific stocks
