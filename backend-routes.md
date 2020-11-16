@@ -1,11 +1,9 @@
 # HTML
-* GET /StaticPagesController#root
+* `GET /StaticPagesController#root`
 
-# HTML
-* (11/22)
 # API
 ## users
-* `POST /api/users` - Sign Up
+* `POST` /api/users` - Sign Up
 ## sessions
 * `POST /api/session` - Log In
 * `DELETE /api/session` - Log Out
