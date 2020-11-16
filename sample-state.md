@@ -7,51 +7,51 @@
       1: {
         id: 1,
         name: 'Apple'
-        ticker_symbol: 'AAPL',
-        price: 117.43
- 
+        tickerSymbol: 'AAPL'
       },
       2: {
         id: 2,
         name: 'Fastly'
-        ticker_symbol: 'FSLY',
-        price: 69.80
+        tickerSymbol: 'FSLY'
         
       }
     },
     users: {
       1: {
         id: 1,
-        username: "kanyewest",
-        email: "rapgoat@hotmail.com 
+        email: "rapgoat@hotmail.com,
+        firstName: 'Kanye',
+        lastName: 'West',
+        buyingPower: '100000.00'
+
       },
     },
     transactions: {
       10: {
         user_id: 1,
-        stock_id: 2,
-         share_quantity: 10,
-        transaction_type: sell
-        transaction_cost: ?
-        is_completed: false
+        tickerSymbol: 'APPL',
+        shareQuantity: 10,
+        transactionType: 'sell'
+        pricePerShare: ?
+        isCompleted: false
       },
       1445: {
         userId: 2,
-        stockId: 2,
-        share_quantity: 10,
-        transaction_type: buy
-        transaction_cost: ?
-        is_completed: true
+        tickerSymbol: 'FSLY',
+        shareQuantity: 10,
+        transactionType: 'buy'
+        transactionCost: ?
+        isCompleted: true
       }
     },
     watchList: {
       10: {
         userId: 1,
-        stockId: 1,
+        tickerSymbol: 'APPL',
       },
       2: {
         userId: 1,
-        stockId: 5,
+        tickerSymbol: 'FSLY',
       }
     }
   },
