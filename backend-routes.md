@@ -16,4 +16,4 @@
 
 * `GET /api/watchlists/ticker_symbol` - Retrieve user's watch list
 * `POST /api//watchlists/ticker_symbol` - Pin stock to watch list
-* * DELETE /api/watchlists/ticker_symbol - Remove stock from watch list
+*  `DELETE /api/watchlists/ticker_symbol` - Remove stock from watch list
