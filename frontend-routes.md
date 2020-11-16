@@ -32,5 +32,5 @@ The following routes, defined in App, will render components between NavBar and 
   - Stocks_index
   - StockIndexItem
 
-* /stocks/ticker_symbol
+* /stocks/:ticker_symbol
   - show_stock
