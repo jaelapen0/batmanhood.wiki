@@ -1,4 +1,7 @@
 # HTML
+* GET /StaticPagesController#root
+
+# HTML
 * (11/22)
 # API
 ## users
@@ -7,12 +10,12 @@
 * `POST /api/session` - Log In
 * `DELETE /api/session` - Log Out
 ## stocks
-* `GET /api/stocks/:stock_id `- Page showing stock details
+* `GET /api/stocks/ticker_symbol` - Page showing stock details
 ## transactions
-* `GET /api/transactions/user_id` - Pull the user's transaction history
-* `POST /api/transactions/user_id `- Create (BUY and SELL) transactions
+* `GET /api/transactions/current_user` - Pull the user's transaction history
+* `POST /api/transactions/current_user`- Create (BUY and SELL) transactions
 ## watchlist
 
-* `GET /api/watchlists/user_id` - Retrieve user's watch list
-* `POST /api/user_id/watchlists/stock_id` - Pin stock to watch list
-* * DELETE /api/user_id/watchlists/stock_id - Remove stock from watch list
+* `GET /api/watchlists/ticker_symbol` - Retrieve user's watch list
+* `POST /api//watchlists/ticker_symbol` - Pin stock to watch list
+* * DELETE /api/watchlists/ticker_symbol - Remove stock from watch list
