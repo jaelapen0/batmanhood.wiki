@@ -36,7 +36,7 @@
         isCompleted: false
       },
       1445: {
-        userId: 2,
+        userId: 1,
         tickerSymbol: 'FSLY',
         shareQuantity: 10,
         transactionType: 'buy'
